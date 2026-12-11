@@ -6,9 +6,9 @@
 
 💡 Me gusta explorar nuevas tecnologías y desarrollar soluciones de software y trucos rápidos.
 
-🎓 Actualmente estoy estudiando Tecnología en Desarrollo de Sistemas Informaticos
+🎓 Actualmente estoy estudiando Ingeniería de Sistemas
 
-🌱 Estoy en camino de aprender más en areas de software, redes y demas relacionados
+🌱 Mi enfoque esta ligado a las areas de diseño de software e implementación tanto de bases de datos como el uso responsable de la IA
 
 ✍️ En mi tiempo libre, me dedico a aprender mas sobre la programación en cursos en linea y desarrollo proyectos propios de lo que voy aprendiendo
 
